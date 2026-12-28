@@ -1,10 +1,10 @@
 {
  "titulo": "Monitor de Queimadas · Brasil",
- "atualizado_em": "2026-12-27T19:50Z",
- "ultimo_dia_inpe": "2026-12-26",
+ "atualizado_em": "2026-12-28T01:14Z",
+ "ultimo_dia_inpe": "2026-12-27",
  "dias": 7,
  "estados": [],
- "total_focos": 4253,
+ "total_focos": 4091,
  "total_alertas": 0,
  "demo": false,
  "mapa": {
